@@ -1,5 +1,5 @@
 > [!NOTE]
-> I'm using GitHub less for a little bit because I have to revise and go to the gym so I'm always too exhausted to want to code but I will when I have the time. I'm saving up crypto too: [bc1qjqtszxz72e23nwq8yf7x9csvudn3ss7wmt89dk](https://metasleuth.io/result/btc/bc1qjqtszxz72e23nwq8yf7x9csvudn3ss7wmt89dk) (I also have LTC but multiple addresses make it hard to show)
+> I'm less active due to being preoccupied with school and the gym
 
 ---
 
